@@ -8,7 +8,7 @@ Fortgeschrieben nach jedem Deploy, der etwas an der Infrastruktur ändert.
 |---|---|
 | Projekt | `p-flw0r0` „Ticket“, Host `schmalge` (Space-Server, wie luibui) |
 | Stack | `inhouseticket` (`1099f46e-5c61-446a-83bc-60e17ccdf626`), Definition `infra/mittwald-stack.yml` |
-| Container | `app` (`928394b5-…`, c-zgfdbf, Next.js, Port 3000, 512m) · `postgres` (`7eb23623-…`, c-ktw3ya, Postgres 16, 512m, Volume `inhouseticket-pgdata`) |
+| Container | `app` (`928394b5-…`, c-zgfdbf, Next.js, Port 3000, 512m) · `postgres` (`7eb23623-…`, c-ktw3ya, Postgres 16, 512m, Volume `inhouseticket-pgdata`, kein veröffentlichter Port – erreichbar nur als `postgres:5432` im Stack) |
 | Image | `ghcr.io/herrlen/inhouseticket:sha-<commit>`, gebaut vom CI-Job `image` für grüne `main`-Commits |
 | Registry | GitHub (ghcr.io), Benutzer `herrlen`, Token der GitHub-CLI (Lens Wahl, voller Repo-Zugriff; wird ungültig bei gh-Neuanmeldung → dann neu eintragen) |
 | Mail | SMTP `mail.agenturserver.de:465`, Absender `no-reply@inhouseticket.com`, Reply-To `hello@inhouseticket.com` |

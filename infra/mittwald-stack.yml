@@ -21,8 +21,8 @@ services:
       - inhouseticket-pgdata:/var/lib/postgresql/data
       # Nightly pg_dump target (mittwald cronjob, docs/betrieb.md → Backups); part of the project backup.
       - inhouseticket-pgbackup:/backups
-    ports:
-      - "5432:5432/tcp"
+    # No `ports`: the app reaches it as postgres:5432 inside the stack, the nightly pg_dump runs in this
+    # container. Publishing 5432 was never needed (wytboard, ai-gateway, wawisys run without it).
     restartPolicy: unless-stopped
     deploy:
       resources:
