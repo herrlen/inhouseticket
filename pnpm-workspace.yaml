@@ -8,4 +8,5 @@ overrides:
   fast-uri@>=3.0.0 <3.1.9: ^3.1.9
   ip-address@<10.7.4: ^10.7.4
   qs@>=6.7.0 <6.16.1: ^6.16.1
-  vite: ^8.3.3 # peer of vitest (dev only); the range form does not reach peer resolutions
+  vite: ^8.3.8 # peer of vitest (dev only); the range form does not reach peer resolutions
+  "@esbuild-kit/core-utils>esbuild": ^0.25.4 # drizzle-kit > @esbuild-kit (migration tool only)
